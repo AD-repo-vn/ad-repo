@@ -42,14 +42,15 @@ ul.feat{line-height:1.75;padding-left:22px}footer{text-align:center;margin-top:3
 <h2>Thông tin gói</h2><div class="card"><div>
 <p><b>Mã gói:</b> com.anhdang.tweakpacker<br><b>Phiên bản:</b> 1.2.8<br><b>Dạng máy:</b> iphoneos-arm (rootful), iphoneos-arm64 (rootless), iphoneos-arm64e (roothide)<br><b>Nhóm:</b> Applications<br><b>Nguồn:</b> AD Repo</p></div></div>
 <h2>Ý tưởng &amp; Cảm ơn</h2>
-<p>Phần chuyển đổi gói giữa rootless, roothide và rootful học và gộp cách làm từ các dự án mã nguồn mở:</p>
+<p>TweakPacker không tự nghĩ ra mọi cách chuyển đổi. Phần chuyển gói giữa rootless, roothide và rootful được học, đối chiếu và gộp cách làm từ các dự án mã nguồn mở dưới đây. Xin trân trọng cảm ơn từng tác giả và đội phát triển đã chia sẻ mã nguồn để cộng đồng học hỏi:</p>
 <ul class="feat">
-<li><b>RootHide Patcher</b> (GPL-3) — vá đường dẫn thư viện trong binary sang dạng tương đối theo vị trí file, ký lại gói.</li>
-<li><b>Derootifier</b> (GPL-3) — ánh xạ thư viện substrate và bổ sung đường dẫn tìm thư viện khi chuyển dạng máy.</li>
-<li><b>rootless-patcher</b> (MIT) — giữ quyền file và thông tin ký khi đóng gói lại, sửa biểu tượng gói.</li>
-<li><b>Xinamine / Xinam1ne</b> — ý tưởng liên kết tương thích (symlink) giữa các cây thư mục jailbreak.</li>
+<li><b>RootHidePatcher — đội RootHide (roothide), giấy phép GPL-3.0</b><br>Công cụ chuyển gói rootless sang roothide. TweakPacker học cách vá Mach-O: đổi install name/rpath dạng /var/jb/... sang đường dẫn tương đối @loader_path/.jbroot/... (app dùng chuỗi @loader_path/../.. theo độ sâu), thêm LC_RPATH vào khoảng trống header khi cần, ký lại bằng ldid và cảnh báo khi binary còn sót chuỗi đường dẫn cứng; đồng thời học việc từ chối/cảnh báo với gói lõi của hệ thống.<br>Mã nguồn: <a href="https://github.com/roothide/RootHidePatcher">https://github.com/roothide/RootHidePatcher</a></li>
+<li><b>Derootifier — haxi0, giấy phép GPL-3.0</b><br>App chuyển tweak rootful sang rootless, dùng bộ chuyển đổi rootless của Procursus (script repack-rootless). TweakPacker học cách ánh xạ thư viện CydiaSubstrate sang @rpath/libsubstrate.dylib và bổ sung rpath để tweak tìm đúng thư viện sau khi chuyển dạng máy.<br>Mã nguồn: <a href="https://github.com/haxi0/Derootifier">https://github.com/haxi0/Derootifier</a></li>
+<li><b>rootless-patcher — Nightwind (NightwindDev), giấy phép MIT, © 2024 Nightwind</b><br>Công cụ dòng lệnh chuyển rootful sang rootless không cần symlink kiểu Xina. TweakPacker học cách giữ entitlements khi ký lại binary, giữ nguyên quyền file khi đóng gói lại và sửa trường Icon trong thông tin gói.<br>Mã nguồn: <a href="https://github.com/NightwindDev/rootless-patcher">https://github.com/NightwindDev/rootless-patcher</a></li>
+<li><b>Xinamine — Paisseon (cùng Sudo), giấy phép AGPL-3.0</b><br>Thêm tương thích cho tweak đã vá kiểu Xina chạy trên Dopamine bằng liên kết tương thích (symlink) giữa các cây thư mục jailbreak. TweakPacker lấy ý tưởng tương thích này; vì app không tạo được symlink hệ thống như jailbreak lúc khởi động, app thay bằng rpath tương đối trong binary.<br>Mã nguồn: <a href="https://github.com/Paisseon/Xinamine">https://github.com/Paisseon/Xinamine</a></li>
+<li><b>Xinam1ne — CyPwn, giấy phép MIT</b><br>Jailbreak semi-untethered ký vĩnh viễn cho iOS 15, cùng họ ý tưởng tương thích kiểu Xina. TweakPacker tham khảo ý tưởng symlink tương thích của họ Xina/Xinamine khi thiết kế đường chuyển đổi.<br>Mã nguồn: <a href="https://github.com/CyPwn/Xinam1ne">https://github.com/CyPwn/Xinam1ne</a></li>
 </ul>
-<p>Cảm ơn các tác giả của những dự án trên đã chia sẻ mã nguồn mở để cộng đồng học hỏi và phát triển tiếp.</p>
+<p>Các thư viện phụ trợ được các dự án trên dùng và ghi trong README của họ: AuxiliaryExecute của Lakr233 (MIT) và FluidGradient của Cindori (MIT). Mọi tên dự án, tác giả và giấy phép ở trên đều đối chiếu từ chính mã nguồn và kho lưu trữ của dự án.</p>
 <h2>Thêm nguồn AD Repo</h2>
 <div class="grid"><a class="btn" href="sileo://source/https://solmedia13.github.io/ad-repo/"><span class="ic">S</span>Thêm vào Sileo</a>
 <a class="btn alt" href="zbra://sources/add/https://solmedia13.github.io/ad-repo/"><span class="ic">Z</span>Thêm vào Zebra</a></div>
