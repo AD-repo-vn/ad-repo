@@ -112,6 +112,63 @@ MD5sum: 04c4b818633a3a2061a1e43518f3ad72
 SHA1: cf125ee2b531cdc0fff33a555970c3755b7996eb
 SHA256: 87382a7686bc84e89b4ec15956c1ee3b3cab3c56715796c2e1edc004ddd78161
 
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm
+Version: 1.2.4
+Installed-Size: 1300
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
+Filename: debs/com.anhdang.spacescope_1.2.4_iphoneos-arm.deb
+Size: 387434
+MD5sum: 8e958bd1348f6694da47a6c542aaebf1
+SHA1: 941121c38a8639a1b8c2b6049ee0fb7f2cf81393
+SHA256: 6c4d1502e250e3ddec55e3f81ca07e11b9cc78276cef7cd94fe0523126dbc8bf
+
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64
+Version: 1.2.4
+Installed-Size: 1300
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
+Filename: debs/com.anhdang.spacescope_1.2.4_iphoneos-arm64.deb
+Size: 388310
+MD5sum: fe48d7bdbac28e531d0608c8f824b6ab
+SHA1: 0b1fd9a2a6a6a81ddf44021ae343eaf8f7606b46
+SHA256: 9df6592d4f7d63a2347e50ab143cd16400e83c995c32d4b6562082c9988a3af4
+
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64e
+Version: 1.2.4
+Installed-Size: 1300
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
+Filename: debs/com.anhdang.spacescope_1.2.4_iphoneos-arm64e.deb
+Size: 387606
+MD5sum: 356c20b65f0bf44174ac6b6c9ade0792
+SHA1: d2a6d7147fe97bcb2985d1bf7932fd5cb62db57a
+SHA256: 07f9997d9eb48005bf6e6db2cb0f9be574df262665518b80cc483ff4043878f7
+
 Package: com.anhdang.tweakpacker
 Name: TweakPacker
 Description: Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), chia sẻ trực tiếp từ app. Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore. Kiểm tra file .deb và file nén backup: chấm điểm sẵn sàng theo màu xanh/vàng/đỏ, liệt kê rõ file thiếu, file thừa và file lệch dung lượng/mã kiểm tra kèm tên và đường dẫn. Khôi phục ngay trong app: cài gói kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui. Kho backup và Kho restore quản lý các đợt sao lưu: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả. Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip, kèm danh sách repo vào file nén backup. Báo cáo lỗi ngay trong app: gửi file log kèm thông tin máy để được kiểm tra và sửa lỗi. Tự kiểm tra bản cập nhật mới từ AD Repo và mở Sileo để cập nhật. Hỗ trợ máy rootless, roothide và rootful, giao diện tiếng Việt, vuốt từ mép trái để quay lại.
@@ -339,3 +396,60 @@ Size: 574516
 MD5sum: b5d4ba4acd1cd46ccf216f22c5f64e9e
 SHA1: dcf42cee234b65552e1c2c73edff4b3821c71deb
 SHA256: 1cf62ef3b95e4bf03abe7919d4f60c88caf199619b121a55d5f055b70c77aa45
+
+Package: com.anhdang.tweakpacker
+Name: TweakPacker
+Description: Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), chia sẻ trực tiếp từ app. Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore. Kiểm tra file .deb và file nén backup: chấm điểm sẵn sàng theo màu xanh/vàng/đỏ, liệt kê rõ file thiếu, file thừa và file lệch dung lượng/mã kiểm tra kèm tên và đường dẫn. Khôi phục ngay trong app: cài gói kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui. Kho backup và Kho restore quản lý các đợt sao lưu: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả. Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip, kèm danh sách repo vào file nén backup. Báo cáo lỗi ngay trong app: gửi file log kèm thông tin máy để được kiểm tra và sửa lỗi. Tự kiểm tra bản cập nhật mới từ AD Repo và mở Sileo để cập nhật. Hỗ trợ máy rootless, roothide và rootful, giao diện tiếng Việt, vuốt từ mép trái để quay lại.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm
+Version: 1.2.19
+Installed-Size: 2156
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
+Filename: debs/com.anhdang.tweakpacker_1.2.19_iphoneos-arm.deb
+Size: 574954
+MD5sum: 7cd145e82cbfcc5882e9b54806036d3a
+SHA1: eb5b9a6584930e17037e53ba10686c4f80cb28cc
+SHA256: f8364d881ac3f8a645704fba369e71df4cb50be63f40bc148be1b2da2bbe49d0
+
+Package: com.anhdang.tweakpacker
+Name: TweakPacker
+Description: Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), chia sẻ trực tiếp từ app. Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore. Kiểm tra file .deb và file nén backup: chấm điểm sẵn sàng theo màu xanh/vàng/đỏ, liệt kê rõ file thiếu, file thừa và file lệch dung lượng/mã kiểm tra kèm tên và đường dẫn. Khôi phục ngay trong app: cài gói kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui. Kho backup và Kho restore quản lý các đợt sao lưu: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả. Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip, kèm danh sách repo vào file nén backup. Báo cáo lỗi ngay trong app: gửi file log kèm thông tin máy để được kiểm tra và sửa lỗi. Tự kiểm tra bản cập nhật mới từ AD Repo và mở Sileo để cập nhật. Hỗ trợ máy rootless, roothide và rootful, giao diện tiếng Việt, vuốt từ mép trái để quay lại.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64
+Version: 1.2.19
+Installed-Size: 2156
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
+Filename: debs/com.anhdang.tweakpacker_1.2.19_iphoneos-arm64.deb
+Size: 573938
+MD5sum: 0c00df4ab1502a656aa9af040f1f6b37
+SHA1: 4a863fdda9c3ccc35ebf04e7cde357d716fbc233
+SHA256: 032ed2fd16e42125245d4ad7b9dbd4af99b0d589d3acd252416900db14999671
+
+Package: com.anhdang.tweakpacker
+Name: TweakPacker
+Description: Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), chia sẻ trực tiếp từ app. Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore. Kiểm tra file .deb và file nén backup: chấm điểm sẵn sàng theo màu xanh/vàng/đỏ, liệt kê rõ file thiếu, file thừa và file lệch dung lượng/mã kiểm tra kèm tên và đường dẫn. Khôi phục ngay trong app: cài gói kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui. Kho backup và Kho restore quản lý các đợt sao lưu: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả. Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip, kèm danh sách repo vào file nén backup. Báo cáo lỗi ngay trong app: gửi file log kèm thông tin máy để được kiểm tra và sửa lỗi. Tự kiểm tra bản cập nhật mới từ AD Repo và mở Sileo để cập nhật. Hỗ trợ máy rootless, roothide và rootful, giao diện tiếng Việt, vuốt từ mép trái để quay lại.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64e
+Version: 1.2.19
+Installed-Size: 2156
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
+Filename: debs/com.anhdang.tweakpacker_1.2.19_iphoneos-arm64e.deb
+Size: 574948
+MD5sum: ff75a0e8ae6115658f4f6b86cfd1cc23
+SHA1: fa81c5e09411d843c79c2404b6b915ca43f17531
+SHA256: 1569fd8fb9b637f8c748042d9b5e5f33e83f045d73c934b4a41fde9c9713b83f
