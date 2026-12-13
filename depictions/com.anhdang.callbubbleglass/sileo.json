@@ -1,0 +1,27 @@
+{
+  "minVersion": "0.7.1",
+  "class": "DepictionStackView",
+  "headerImage": "https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.callbubbleglass.png?v=1",
+  "tintColor": "#047857",
+  "views": [
+    {
+      "class": "DepictionHeaderView",
+      "title": "CallBubble Glass"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD.\n\n- Bong bóng cuộc gọi kính lỏng nhìn xuyên\n- Cuộc gọi đến, đang gọi mở rộng, thu nhỏ nhiều mức\n- Ấn giữ quạt Cúp, Loa, Mở rộng\n- Bảng gọi Ưa thích, Gần đây, Danh bạ, Bàn phím\n- Báo cáo lỗi và kiểm tra cập nhật ngay trong cài đặt"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "class": "DepictionHeaderView",
+      "title": "Ý tưởng & Cảm ơn"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD. Kính lỏng học LiquidGlassKit của Alexey Demin, Liquid (Gl)ass của WinAviation/dylv, LiquidGlaze của Zege, Vitreux của MTAC, CC26 của therealhoodboy; giao diện Swift học Comet và Dodo. Cảm ơn các tác giả."
+    }
+  ]
+}
