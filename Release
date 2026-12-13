@@ -7,14 +7,14 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: AD Repo - tweak jailbreak tieng Viet
 MD5Sum:
- d7b6768dacb3120cd66a14d533acd415             4467 Packages
- c7bdf7cdb22c3c4d4b1208399fa28491             1186 Packages.gz
- 5062f3a068b47651885d2e16a88261bc             1379 Packages.bz2
+ 941829bf5210d9ef4b203d1d3a08d712             5280 Packages
+ 2e345b7b2126e6f01fafe38afcbcc986             1251 Packages.gz
+ 8cf2b08ce2153cd6714f5d612028cb50             1515 Packages.bz2
 SHA1:
- 09bdd6bfe66f81992c8c1c31299db604ab785c82             4467 Packages
- e2fd071286c2a3c8ec214511305f5c2718aff39a             1186 Packages.gz
- 3ef08c79c606115da654f8a52e2f8d520a0b746c             1379 Packages.bz2
+ ffbee17dbdde2c6d152a129160d32e26b9f819ba             5280 Packages
+ 65f4cb47ef9a520eff96dc3d5d4613ebcb750851             1251 Packages.gz
+ e945a4ea06aa788e1dbb6694a1e2186846edbff6             1515 Packages.bz2
 SHA256:
- 79ce7c6360a258459a5e6fbc0467249d7c3323cdecca7af6a473eb89d6b0dad5             4467 Packages
- 4284b83b546f6578dfe0fb378c1be4905dfd72f419d30fc9357d2ef31780fe94             1186 Packages.gz
- 79b0c0fecefd99af366eec56ab228c89dce1fdd23d439ae080c1eb24fc56dbc1             1379 Packages.bz2
+ 950adb308a52cdf85adea386aad7e23312c27d1600c7bbe1ad79cbe64b482178             5280 Packages
+ f1b6b94851ab4fccba3aec5ea25c3cc9cb605b6a9720752ce06ccba18d3071b5             1251 Packages.gz
+ 29fa75e62f0270b1674fb56ab2442a346b8b3bc6122fc3f586cdc0a30bbf2f8e             1515 Packages.bz2

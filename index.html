@@ -1,5 +1,49 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AD Repo</title><style>body{font-family:-apple-system,sans-serif;margin:0;background:#0b3d2e;color:#fff}main{max-width:640px;margin:auto;padding:32px 20px}.card{background:rgba(255,255,255,.1);border-radius:16px;padding:18px;margin:16px 0}.muted{opacity:.7;font-size:13px}a.btn{display:block;text-align:center;background:#16a34a;color:#fff;padding:16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:18px}</style></head>
-<body><main><h1>AD Repo</h1><p>Nguồn tweak jailbreak tiếng Việt — rootless, roothide và rootful.</p>
-<a class="btn" href="sileo://source/https://solmedia13.github.io/ad-repo/">Thêm vào Sileo</a>
-<p class="muted">Hoặc thêm thủ công địa chỉ: https://solmedia13.github.io/ad-repo/</p><div class="card"><h2>TweakPacker 1.2.8</h2><p>Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), ch…</p><p class="muted">com.anhdang.tweakpacker</p></div></main></body></html>
+<title>AD Repo — Nguồn tweak jailbreak tiếng Việt</title><link rel="icon" href="CydiaIcon.png"><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f2f7f4;color:#10231b}
+@media(prefers-color-scheme:dark){body{background:#07120d;color:#e8f5ee}.card{background:#10231b!important;border-color:#1e3a2d!important}.muted{color:#9fc4b1!important}.copybox{background:#0a1a12!important}}
+main{max-width:760px;margin:auto;padding:28px 18px 48px}
+.hero{text-align:center;padding:34px 18px;border-radius:28px;color:#fff;background:linear-gradient(135deg,#064e3b,#047857 55%,#10b981);box-shadow:0 18px 40px rgba(4,120,87,.35)}
+.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.hero h1{margin:16px 0 6px;font-size:42px;letter-spacing:-.5px}.hero p{margin:0;opacity:.92;font-size:17px}
+h2{margin:30px 0 12px;font-size:21px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+a.btn{display:flex;align-items:center;gap:12px;padding:16px;border-radius:16px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;background:#047857}
+a.btn.alt{background:#fff;color:#065f46;border:2px solid #10b981}
+a.btn span.ic{width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:18px}
+a.btn.alt span.ic{background:#d1fae5}
+.copybox{display:flex;gap:10px;align-items:center;background:#fff;border:2px dashed #10b981;border-radius:16px;padding:14px}
+.copybox code{flex:1;font-size:15px;word-break:break-all}
+button.copy{background:#047857;color:#fff;border:0;border-radius:12px;padding:12px 16px;font-weight:700;font-size:15px;cursor:pointer}
+.card{background:#fff;border:1px solid #d9e9df;border-radius:20px;padding:18px;margin:14px 0;display:flex;gap:16px;align-items:flex-start}
+.card img.icon{width:72px;height:72px;border-radius:17px}
+.card h3{margin:2px 0 4px;font-size:20px}.muted{color:#5b7266;font-size:14px}
+.pill{display:inline-block;background:#d1fae5;color:#065f46;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;margin:2px 4px 2px 0}
+.banner{width:100%;border-radius:20px;display:block}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:6px 2px}.shots img{width:190px;border-radius:22px;border:1px solid #d9e9df}
+ul.feat{line-height:1.75;padding-left:22px}footer{text-align:center;margin-top:36px}
+</style></head><body><main>
+<section class="hero"><img src="CydiaIcon.png" alt="AD Repo"><h1>AD Repo</h1>
+<p>Nguồn tweak jailbreak tiếng Việt<br>Rootless · Roothide · Rootful</p></section>
+<h2>Thêm nguồn vào ứng dụng của bạn</h2>
+<div class="grid">
+<a class="btn" href="sileo://source/https://solmedia13.github.io/ad-repo/"><span class="ic">S</span>Thêm vào Sileo</a>
+<a class="btn alt" href="zbra://sources/add/https://solmedia13.github.io/ad-repo/"><span class="ic">Z</span>Thêm vào Zebra</a>
+<a class="btn alt" href="installer://add/repo=https://solmedia13.github.io/ad-repo/"><span class="ic">I</span>Thêm vào Installer</a>
+<a class="btn alt" href="apt-repo://https://solmedia13.github.io/ad-repo/"><span class="ic">Sa</span>Thêm vào Saily</a>
+</div>
+<h2>Thêm thủ công</h2>
+<div class="copybox"><code id="repo-url">https://solmedia13.github.io/ad-repo/</code><button class="copy" onclick="copyUrl()">Chép địa chỉ</button></div>
+<p class="muted" id="copied"></p>
+<h2>Tweak trong nguồn</h2>
+<div class="card"><img class="icon" src="icons/com.anhdang.tweakpacker.png" alt="TweakPacker">
+<div><h3>TweakPacker <span class="muted">1.2.8</span></h3>
+<p class="muted">Sao lưu và khôi phục tweak đã cài kèm file setting, chuyển đổi giữa rootless, roothide và rootful, kiểm tra file backup thiếu/thừa/lệch từng file.</p>
+<span class="pill">Rootless</span><span class="pill">Roothide</span><span class="pill">Rootful</span><span class="pill">Tiếng Việt</span>
+<p><a href="depictions/com.anhdang.tweakpacker/">Xem mô tả chi tiết</a></p></div></div>
+<footer class="muted">AD Repo — tweak làm tại Việt Nam, giao diện tiếng Việt.</footer>
+</main><script>
+function copyUrl(){var t=document.getElementById('repo-url').textContent;
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,done)}else{done()}
+function done(){document.getElementById('copied').textContent='Đã chép địa chỉ nguồn. Dán vào mục Thêm nguồn trong Sileo/Zebra/Installer.'}}
+</script></body></html>
