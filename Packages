@@ -464,7 +464,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm
 Version: 2.2.11
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -484,7 +484,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 2.2.11
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -504,7 +504,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 2.2.11
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -524,7 +524,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm
 Version: 2.2.12
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -544,7 +544,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 2.2.12
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -564,7 +564,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 2.2.12
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -584,7 +584,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm
 Version: 2.2.13
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -604,7 +604,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 2.2.13
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -624,7 +624,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 2.2.13
 Installed-Size: 1372
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -644,7 +644,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm
 Version: 2.2.14
 Installed-Size: 1556
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -664,7 +664,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 2.2.14
 Installed-Size: 1556
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
@@ -684,7 +684,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 2.2.14
 Installed-Size: 1556
-Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher-v2.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
 Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
 SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
