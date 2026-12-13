@@ -1,0 +1,20 @@
+Origin: AD Repo
+Label: AD Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: AD Repo - tweak jailbreak tieng Viet
+MD5Sum:
+ d7b6768dacb3120cd66a14d533acd415             4467 Packages
+ c7bdf7cdb22c3c4d4b1208399fa28491             1186 Packages.gz
+ 5062f3a068b47651885d2e16a88261bc             1379 Packages.bz2
+SHA1:
+ 09bdd6bfe66f81992c8c1c31299db604ab785c82             4467 Packages
+ e2fd071286c2a3c8ec214511305f5c2718aff39a             1186 Packages.gz
+ 3ef08c79c606115da654f8a52e2f8d520a0b746c             1379 Packages.bz2
+SHA256:
+ 79ce7c6360a258459a5e6fbc0467249d7c3323cdecca7af6a473eb89d6b0dad5             4467 Packages
+ 4284b83b546f6578dfe0fb378c1be4905dfd72f419d30fc9357d2ef31780fe94             1186 Packages.gz
+ 79b0c0fecefd99af366eec56ab228c89dce1fdd23d439ae080c1eb24fc56dbc1             1379 Packages.bz2
