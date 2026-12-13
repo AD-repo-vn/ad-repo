@@ -1,7 +1,7 @@
 {
   "minVersion": "0.7.1",
   "class": "DepictionStackView",
-  "headerImage": "https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4",
+  "headerImage": "https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4",
   "tintColor": "#047857",
   "views": [
     {
@@ -10,32 +10,32 @@
       "itemSize": "{190, 412}",
       "screenshots": [
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-1-dacai.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-1-dacai.png?v=8",
           "accessibilityText": "Tab Đã cài: danh sách tweak, tick chọn để backup",
           "video": false
         },
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-2-khobackup.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-2-khobackup.png?v=8",
           "accessibilityText": "Tab Kho backup: kho backup, kho restore, repo và lọc dạng máy",
           "video": false
         },
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-3-kiemtra.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-3-kiemtra.png?v=8",
           "accessibilityText": "Tab Kiểm tra .deb: chấm điểm xanh, checklist, file thiếu",
           "video": false
         },
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-4-apptweak.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-4-apptweak.png?v=8",
           "accessibilityText": "Tab App & Tweak: tweak chích vào từng app",
           "video": false
         },
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-5-nhatky.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-5-nhatky.png?v=8",
           "accessibilityText": "Tab Nhật ký: lịch sử backup, restore, kiểm tra",
           "video": false
         },
         {
-          "url": "https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-6-caidat.png?v=8",
+          "url": "https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.tweakpacker/shot-6-caidat.png?v=8",
           "accessibilityText": "Tab Cài đặt: nền ứng dụng, nơi lưu trữ, báo cáo lỗi, kiểm tra cập nhật",
           "video": false
         }
