@@ -1,0 +1,27 @@
+{
+  "minVersion": "0.7.1",
+  "class": "DepictionStackView",
+  "headerImage": "https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=1",
+  "tintColor": "#047857",
+  "views": [
+    {
+      "class": "DepictionHeaderView",
+      "title": "SpaceScope"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD.\n\n- Quét toàn máy xem dung lượng nặng ở đâu\n- Liệt kê file nặng nhất, ảnh, video và file tải về\n- Tìm file trùng lặp, xoá bản sao và luôn giữ file gốc\n- Tìm rác ẩn và tàn dư jailbreak\n- Dọn an toàn qua thùng rác tạm, đo lại sau khi dọn\n- Báo cáo lỗi và kiểm tra cập nhật ngay trong app"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "class": "DepictionHeaderView",
+      "title": "Ý tưởng & Cảm ơn"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD. Giao diện Swift học từ Comet của Ginsu và Dodo; khung tweak Swift tham khảo Orion và Atria; hiệu ứng tham khảo Cylinder Reborn và Snowboard. Cảm ơn các tác giả mã nguồn mở."
+    }
+  ]
+}

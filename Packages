@@ -9,6 +9,8 @@ Version: 1.2.2
 Installed-Size: 1300
 Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
 Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm.deb
 Size: 386208
 MD5sum: 9c46844a2ab93d9292903ff3658d0650
@@ -26,6 +28,8 @@ Version: 1.2.2
 Installed-Size: 1300
 Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
 Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm64.deb
 Size: 386634
 MD5sum: bc121747e41f9bb673c663e2d680f379
@@ -43,6 +47,8 @@ Version: 1.2.2
 Installed-Size: 1300
 Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.anhdang.spacescope.png
 Header: https://ad-repo-vn.github.io/ad-repo/banners/com.anhdang.spacescope.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.anhdang.spacescope/sileo.json?v=8
 Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm64e.deb
 Size: 386880
 MD5sum: bac6ff41047da110a8f2863a4b5f42fa
