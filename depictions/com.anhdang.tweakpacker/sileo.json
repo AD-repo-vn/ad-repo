@@ -82,6 +82,11 @@
       "class": "DepictionSeparatorView"
     },
     {
+      "class": "DepictionSubheaderView",
+      "title": "Ý tưởng và phát triển bởi AD",
+      "useBottomMargin": true
+    },
+    {
       "class": "DepictionHeaderView",
       "title": "Ý tưởng & Cảm ơn",
       "useBoldText": true
