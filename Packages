@@ -8,9 +8,9 @@ Architecture: iphoneos-arm
 Version: 1.2.8
 Installed-Size: 2048
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker.png?v=2
-Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=2
+Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=3
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=2
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=3
 Filename: debs/com.anhdang.tweakpacker_1.2.8_iphoneos-arm.deb
 Size: 542636
 MD5sum: de950b4d2e212e6e0dbe4b9c7f7c7327
@@ -27,9 +27,9 @@ Architecture: iphoneos-arm64
 Version: 1.2.8
 Installed-Size: 2048
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker.png?v=2
-Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=2
+Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=3
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=2
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=3
 Filename: debs/com.anhdang.tweakpacker_1.2.8_iphoneos-arm64.deb
 Size: 542616
 MD5sum: 9f080023fa04ac7add52b89273e58b03
@@ -46,9 +46,9 @@ Architecture: iphoneos-arm64e
 Version: 1.2.8
 Installed-Size: 2048
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker.png?v=2
-Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=2
+Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=3
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=2
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=3
 Filename: debs/com.anhdang.tweakpacker_1.2.8_iphoneos-arm64e.deb
 Size: 544144
 MD5sum: 03e3de28d3e91e77ba5816ef7af32dd0
