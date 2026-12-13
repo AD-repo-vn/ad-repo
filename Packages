@@ -10,7 +10,7 @@ Installed-Size: 2080
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
 Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=7
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
 Filename: debs/com.anhdang.tweakpacker_1.2.9_iphoneos-arm.deb
 Size: 556206
 MD5sum: f6ba5c63ceab4bac0948e661b6dc6e68
@@ -29,7 +29,7 @@ Installed-Size: 2080
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
 Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=7
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
 Filename: debs/com.anhdang.tweakpacker_1.2.9_iphoneos-arm64.deb
 Size: 554148
 MD5sum: cb651934f9bc136853bf713e13307e29
@@ -48,7 +48,7 @@ Installed-Size: 2080
 Icon: https://solmedia13.github.io/ad-repo/icons/com.anhdang.tweakpacker-v4.png
 Header: https://solmedia13.github.io/ad-repo/banners/com.anhdang.tweakpacker.png?v=4
 Depiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/
-SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=7
+SileoDepiction: https://solmedia13.github.io/ad-repo/depictions/com.anhdang.tweakpacker/sileo.json?v=8
 Filename: debs/com.anhdang.tweakpacker_1.2.9_iphoneos-arm64e.deb
 Size: 553662
 MD5sum: 5cd7fdeedae6a5f9d22c612a2e9d29fd
