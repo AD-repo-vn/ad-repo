@@ -1,0 +1,27 @@
+{
+  "minVersion": "0.7.1",
+  "class": "DepictionStackView",
+  "headerImage": "https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=1",
+  "tintColor": "#047857",
+  "views": [
+    {
+      "class": "DepictionHeaderView",
+      "title": "CircleSwitcher"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD.\n\n- Vòng tròn chuyển ứng dụng kính lỏng\n- Thẻ switch vòng cung, thẻ giữa phóng lớn\n- Kính nhìn xuyên, viền sáng, khúc xạ mép kính\n- Chỉnh độ mờ, bo góc, kích thước và tốc độ\n- Báo cáo lỗi và kiểm tra cập nhật ngay trong cài đặt"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "class": "DepictionHeaderView",
+      "title": "Ý tưởng & Cảm ơn"
+    },
+    {
+      "class": "DepictionMarkdownView",
+      "markdown": "Ý tưởng và phát triển bởi AD. Giao diện Swift học từ Comet của Ginsu và Dodo; khung tweak Swift tham khảo Orion và Atria; kính lỏng học LiquidGlassKit của Alexey Demin và cách dựng LiquidGlaze của Zege; hiệu ứng tham khảo Cylinder Reborn và Snowboard. Cảm ơn các tác giả."
+    }
+  ]
+}

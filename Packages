@@ -453,3 +453,63 @@ Size: 574948
 MD5sum: ff75a0e8ae6115658f4f6b86cfd1cc23
 SHA1: fa81c5e09411d843c79c2404b6b915ca43f17531
 SHA256: 1569fd8fb9b637f8c748042d9b5e5f33e83f045d73c934b4a41fde9c9713b83f
+
+Package: com.vn.circleswitcher
+Name: CircleSwitcher
+Description: Vòng tròn chuyển ứng dụng kính lỏng: thẻ switch vòng cung, kính nhìn xuyên, viền sáng, khúc xạ, chỉnh độ mờ bo góc kích thước tốc độ.
+Maintainer: AD
+Author: AD
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
+Architecture: iphoneos-arm
+Version: 2.2.11
+Installed-Size: 1372
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
+Filename: debs/com.vn.circleswitcher_2.2.11_iphoneos-arm.deb
+Size: 560658
+MD5sum: ef07147837c16069cc0321e60bc1fc47
+SHA1: 499f4c856ddfc6c6e7cf6b3cfed540965b24dd67
+SHA256: 9f1dff7f6f357f1a82fc7b10fcbf8f01b1d7b21439a550dcf7601dcf2930eef0
+
+Package: com.vn.circleswitcher
+Name: CircleSwitcher
+Description: Vòng tròn chuyển ứng dụng kính lỏng: thẻ switch vòng cung, kính nhìn xuyên, viền sáng, khúc xạ, chỉnh độ mờ bo góc kích thước tốc độ.
+Maintainer: AD
+Author: AD
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 2.2.11
+Installed-Size: 1372
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
+Filename: debs/com.vn.circleswitcher_2.2.11_iphoneos-arm64.deb
+Size: 560672
+MD5sum: ce4df3a6665ca5c6fa9b8ad783aec5cc
+SHA1: e8b0e18b7edccd055d559d7b2e53d21fec8eaf14
+SHA256: 6c975d2262696c03443780ca933eadd0d8d3d1dd44415032e5e4fa56206c2091
+
+Package: com.vn.circleswitcher
+Name: CircleSwitcher
+Description: Vòng tròn chuyển ứng dụng kính lỏng: thẻ switch vòng cung, kính nhìn xuyên, viền sáng, khúc xạ, chỉnh độ mờ bo góc kích thước tốc độ.
+Maintainer: AD
+Author: AD
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 2.2.11
+Installed-Size: 1372
+Icon: https://ad-repo-vn.github.io/ad-repo/icons/com.vn.circleswitcher.png
+Header: https://ad-repo-vn.github.io/ad-repo/banners/com.vn.circleswitcher.png?v=4
+Depiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/
+SileoDepiction: https://ad-repo-vn.github.io/ad-repo/depictions/com.vn.circleswitcher/sileo.json?v=8
+Filename: debs/com.vn.circleswitcher_2.2.11_iphoneos-arm64e.deb
+Size: 560348
+MD5sum: 7b152965c91552554b10b5f476588f43
+SHA1: 69b43593ed0c55464db83b09225f630da3ea7a2f
+SHA256: 1bc60ee3ca4e481711d7a388c08066e99b3c314617d0f1bddac4e53339803307
