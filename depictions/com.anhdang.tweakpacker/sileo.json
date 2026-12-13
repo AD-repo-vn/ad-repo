@@ -43,7 +43,7 @@
     {
       "class": "DepictionMarkdownView",
       "useSpacing": true,
-      "markdown": "Sao lưu và khôi phục tweak đã cài trên máy jailbreak.\n\n**Tính năng**\n\n- Đóng gói tweak thành .deb kèm setting và dữ liệu, lưu thư mục hoặc zip có mật khẩu, chia sẻ trực tiếp từ app.\n- Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore.\n- Kiểm tra file .deb và file nén: chấm điểm xanh/vàng/đỏ, liệt kê file thiếu, thừa, lệch dung lượng/mã kiểm tra kèm tên và đường dẫn.\n- Khôi phục ngay trong app kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui.\n- Kho backup và Kho restore: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả.\n- Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip.\n- Hỗ trợ máy rootless, roothide, rootful. Giao diện tiếng Việt."
+      "markdown": "Sao lưu và khôi phục tweak đã cài trên máy jailbreak.\n\n**Tính năng**\n\n- Đóng gói tweak thành .deb kèm setting và dữ liệu, lưu thư mục hoặc zip có mật khẩu, chia sẻ trực tiếp từ app.\n- Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore.\n- Kiểm tra file .deb và file nén: chấm điểm xanh/vàng/đỏ, liệt kê file thiếu, thừa, lệch dung lượng/mã kiểm tra kèm tên và đường dẫn.\n- Khôi phục ngay trong app kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui.\n- Kho backup và Kho restore: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả.\n- Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip.\n- Báo cáo lỗi ngay trong app, gửi log kèm thông tin máy.\n- Tự kiểm tra bản cập nhật mới từ AD Repo, mở Sileo để cập nhật.\n- Hỗ trợ máy rootless, roothide, rootful. Giao diện tiếng Việt."
     },
     {
       "class": "DepictionSeparatorView"
@@ -56,7 +56,7 @@
     {
       "class": "DepictionTableTextView",
       "title": "Phiên bản",
-      "text": "1.2.8"
+      "text": "1.2.9"
     },
     {
       "class": "DepictionTableTextView",
