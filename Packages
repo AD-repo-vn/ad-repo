@@ -1,3 +1,48 @@
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm
+Version: 1.2.2
+Installed-Size: 1300
+Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm.deb
+Size: 386208
+MD5sum: 9c46844a2ab93d9292903ff3658d0650
+SHA1: 9358f99f18e1e123bb6ddea91ad7c09c0d5066af
+SHA256: b253c7c9df4c5890bcd36c505c54d8a5af4f4dfb34620c98c256f7516b5717d4
+
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Installed-Size: 1300
+Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm64.deb
+Size: 386634
+MD5sum: bc121747e41f9bb673c663e2d680f379
+SHA1: 7a03cc1977e28dadc192a310f9372ac4be82323d
+SHA256: aed520bf2690d87628758827d10c3abde4d408f41ad522ff99a67ffd28fd7c21
+
+Package: com.anhdang.spacescope
+Name: SpaceScope
+Description: Quét toàn máy xem dung lượng nặng ở đâu: file nặng nhất, ảnh/video/tải về, file trùng lặp (xoá bản sao, luôn giữ file gốc), rác ẩn và tàn dư jailbreak, kèm kết luận vì sao máy full và đo lại sau khi dọn. Storage scanner: find the biggest files, duplicates (always keeps the original), hidden junk and jailbreak leftovers, with a plain-language verdict on why storage is full.
+Maintainer: Quoc
+Author: AD
+Section: Applications
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Installed-Size: 1300
+Filename: debs/com.anhdang.spacescope_1.2.2_iphoneos-arm64e.deb
+Size: 386880
+MD5sum: bac6ff41047da110a8f2863a4b5f42fa
+SHA1: 79bbb1e6bbd7fcfb0f16658d53e2b4ea99f4c136
+SHA256: 5b33ce89bb4da3faaf5bf8bd79d1ee0a1d56cbe8c5c1d6d4163474d37a9b9f6c
+
 Package: com.anhdang.tweakpacker
 Name: TweakPacker
 Description: Sao lưu và khôi phục tweak đã cài trên máy jailbreak. Chọn một hoặc nhiều tweak để đóng gói thành file .deb kèm file setting (prefs) và dữ liệu của tweak, lưu dạng thư mục hoặc một file nén .zip (có thể đặt mật khẩu), chia sẻ trực tiếp từ app. Chuyển đổi gói giữa rootless, roothide và rootful khi backup hoặc restore. Kiểm tra file .deb và file nén backup: chấm điểm sẵn sàng theo màu xanh/vàng/đỏ, liệt kê rõ file thiếu, file thừa và file lệch dung lượng/mã kiểm tra kèm tên và đường dẫn. Khôi phục ngay trong app: cài gói kèm script cài đặt, khôi phục setting đúng vị trí, có bản chụp dự phòng để quay lui. Kho backup và Kho restore quản lý các đợt sao lưu: tick chọn, lọc theo dạng máy, xoá từng mục/nhiều mục/tất cả. Xuất và nhập danh sách repo Sileo dạng .txt hoặc .zip, kèm danh sách repo vào file nén backup. Báo cáo lỗi ngay trong app: gửi file log kèm thông tin máy để được kiểm tra và sửa lỗi. Tự kiểm tra bản cập nhật mới từ AD Repo và mở Sileo để cập nhật. Hỗ trợ máy rootless, roothide và rootful, giao diện tiếng Việt, vuốt từ mép trái để quay lại.
